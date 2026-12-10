@@ -91,6 +91,23 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .category-product .product-info-action{margin-top:16px}
 .category-product .product-info-action .btn{width:100%}
 @media(max-width:560px){.category-product .product-photo{height:230px}}
+
+/* Correzioni mobile iPhone: schede torta, didascalie e piedistalli */
+@media (max-width: 680px) {
+  html, body { width:100%; max-width:100%; overflow-x:hidden; }
+  header { width:100%; }
+  .nav { max-width:100%; overflow-x:auto; overscroll-behavior-x:contain; -webkit-overflow-scrolling:touch; gap:20px; padding-left:8px; padding-right:8px; }
+  .nav a { flex:0 0 auto; font-size:12px; }
+  .pedestal-feature { padding:38px 14px 44px; overflow:hidden; }
+  .pedestal-grid { grid-template-columns:minmax(0,1fr); gap:22px; width:100%; }
+  .pedestal { height:auto; min-height:0; width:100%; min-width:0; padding:8px 8px 40px; display:flex; flex-direction:column; align-items:center; justify-content:flex-start; overflow:visible; }
+  .pedestal img { display:block; width:100%; max-width:520px; height:230px; max-height:58vw; object-fit:contain; object-position:center center; margin:0 auto; }
+  .pedestal label { position:relative; left:auto; right:auto; bottom:auto; display:block; z-index:3; margin:8px auto 0; max-width:calc(100% - 24px); padding:9px 18px; white-space:normal; text-align:center; line-height:1.25; font-size:16px; }
+  .pedestal:before { left:12%; right:12%; bottom:0; height:25px; }
+  .pedestal:after { left:18%; right:18%; bottom:22px; height:9px; }
+  .section { overflow-x:clip; }
+  .products, .mini-grid, .category-screen { min-width:0; }
+}
 </style>
 </head>
 <body>
